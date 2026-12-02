@@ -1,0 +1,365 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    background: linear-gradient(to bottom, #f8fafc 0%, #f8fafc 40%, #5DA9E9 55%, #F9A8D4 65%, #E6C14E 75%, #6FCF8B 85%, #B1A7EB 100%);
+    color: #0b1b2b;
+    line-height: 1.6;
+    max-width: 100%;
+    margin: 0;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: linear-gradient(to right, rgba(93, 170, 233, 0.288) 0%, rgba(249, 168, 212, 0.658) 25%, rgba(230, 192, 78, 0.648) 50%, rgba(111, 207, 140, 0.699) 75%, rgba(177, 167, 235, 0.689) 100%);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    padding: 0.9rem 2rem;
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0;
+}
+
+.logo-nj {
+    height: 32px;
+    width: auto;
+    object-fit: contain;
+}
+
+.brand-name {
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: #0f172a;
+    margin-left: 6px;
+}
+
+header nav {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+header nav a {
+    text-decoration: none;
+    font-weight: 500;
+    color: #1e293b;
+    padding: 0.4rem 0;
+    border-bottom: 2px solid transparent;
+    transition: 0.15s;
+    font-size: 1rem;
+}
+
+header nav a:hover {
+    border-bottom-color: #3b82f6;
+    color: #0b1b2b;
+}
+
+.banner {
+    position: relative;
+    width: 100%;
+    height: 520px;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+.banner-blur {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 180px;
+    background: linear-gradient(to bottom, transparent, #f8fafc);
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem 2rem;
+}
+
+article {
+    flex: 2;
+    min-width: 280px;
+    background: white;
+    padding: 1.8rem 2rem 2.2rem;
+    border-radius: 2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+    border: 1px solid #edf2f7;
+}
+
+article h2 {
+    font-size: 1.9rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin-bottom: 0.4rem;
+    color: #0f172a;
+}
+
+article .subtitle {
+    color: #475569;
+    font-size: 1rem;
+    margin-bottom: 1.2rem;
+}
+
+article h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #0f172a;
+    margin: 1.5rem 0 0.5rem;
+    scroll-margin-top: 80px;
+}
+
+article p {
+    color: #1e293b;
+    margin: 0.8rem 0;
+}
+
+article ul {
+    padding-left: 1.4rem;
+    color: #1e293b;
+    line-height: 2;
+}
+
+.discography-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.discography-list li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 1rem;
+    padding: 1rem 1.2rem;
+    transition: background 0.15s;
+}
+
+.discography-list li:hover {
+    background: #eef2ff;
+    border-color: #c7d2fe;
+}
+
+.disco-info {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.disco-num {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #94a3b8;
+    letter-spacing: 1px;
+    min-width: 20px;
+}
+
+.discography-list .disco-info span:last-child {
+    font-size: 0.95rem;
+    color: #1e293b;
+}
+
+.discography-list iframe {
+    width: 100%;
+    height: 152px;
+    border-radius: 12px;
+    display: block;
+    border: none;
+}
+
+.spotify-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    background: #1db954;
+    color: white;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.35rem 0.9rem;
+    border-radius: 2rem;
+    white-space: nowrap;
+    transition: background 0.15s;
+}
+
+.spotify-link:hover {
+    background: #17a349;
+}
+
+aside {
+    flex: 1;
+    min-width: 280px;
+    background: white;
+    border-radius: 2rem;
+    padding: 1.8rem 1.5rem 2rem;
+    border: 1px solid #edf2f7;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+aside h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #0f172a;
+    margin-bottom: 1rem;
+}
+
+.aside-foto {
+    margin-top: 1.5rem;
+    width: 100%;
+    text-align: center;
+}
+
+.aside-foto img {
+    width: 100%;
+    height: auto;
+    border-radius: 1rem;
+    object-fit: cover;
+    margin-bottom: 0.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.aside-foto p {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+
+.member-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: #f8fafc;
+    padding: 0.8rem;
+    border-radius: 1.5rem;
+    margin-bottom: 0.8rem;
+    width: 100%;
+    border: 1px solid #edf2f7;
+    transition: 0.2s;
+}
+
+.member-card:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.foto-member {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    flex-shrink: 0;
+}
+
+.member-info {
+    flex: 1;
+}
+
+.member-info h4 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #0f172a;
+    margin-bottom: 0.1rem;
+}
+
+.member-info p {
+    font-size: 0.8rem;
+    color: #475569;
+    margin: 0.1rem 0;
+    line-height: 1.4;
+}
+
+.member-info p strong {
+    color: #1e293b;
+    font-weight: 500;
+}
+
+footer {
+    margin-top: 3rem;
+    padding: 1.2rem 2rem;
+    background: white;
+    border-top: 1px solid #edf2f7;
+    text-align: center;
+    color: #475569;
+    font-size: 0.95rem;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 700px) {
+    .hero {
+        height: 300px;
+    }
+    header nav {
+        gap: 1rem;
+    }
+    main {
+        padding: 1rem;
+    }
+    article {
+        padding: 1.5rem;
+    }
+    aside {
+        min-width: 100%;
+    }
+    .member-card {
+        padding: 0.6rem;
+    }
+    .foto-member {
+        width: 50px;
+        height: 50px;
+    }
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f8fafc; 
+}
+
+::-webkit-scrollbar-thumb {
+    background: #5DA9E9; 
+    border-radius: 10px;
+    border: 2px solid #f8fafc; 
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #3b82f6;
+}
